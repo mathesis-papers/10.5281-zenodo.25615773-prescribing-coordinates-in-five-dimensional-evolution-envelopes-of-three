@@ -5,13 +5,15 @@
 We refine Liu’s negative answer (Theorem 1.2, 24 October 2026) to Question 3.7 of Costoya, Fernández Ouaridi and Viruel (arXiv:2609.32784v1, §3, p. 7) for three-dimensional commutative algebras over fields of characteristic different from two with at least four elements. Liu’s argument already allows any nonzero linear functional as the first coordinate of a five-dimensional evolution envelope. Over any field with at least four elements, we give a four-product criterion for prescribing two independent linear functionals as the first two coordinates. The proof extends two evaluations on a conic to a basis of five evaluations.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25615774](https://doi.org/10.5281/zenodo.25615774)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25615773](https://doi.org/10.5281/zenodo.25615773)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field](https://mathesis-omega-research.apps.chrono-ai.fun/papers/costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field?version=1
+Haobo Ma, Wenlin Zhang (2026). Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel. Mathesis, version 1. https://doi.org/10.5281/zenodo.25615774
 
 ## Statement progress
 
