@@ -1,0 +1,290 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Evolution envelopes; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Prescribing coordinates in five-dimensional\\
+evolution envelopes of three-dimensional\\
+commutative algebras\\[3pt]
+\large A refinement of Liu's answer to the evolution dimension question\\
+\large of Costoya, Fernández Ouaridi and Viruel}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{24 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refine Liu's negative answer (Theorem~1.2, 24 October 2026) to Question~3.7 of Costoya, Fernández Ouaridi and Viruel (arXiv:2609.32784v1, \S3, p.~7) for three-dimensional commutative algebras over fields of characteristic different from two with at least four elements. Liu's argument already allows any nonzero linear functional as the first coordinate of a five-dimensional evolution envelope. Over any field with at least four elements, we give a four-product criterion for prescribing two independent linear functionals as the first two coordinates. The proof extends two evaluations on a conic to a basis of five evaluations.
+\end{abstract}
+
+\section{Which coordinates can we choose?}
+
+For a finite-dimensional commutative algebra $A$ over a field $F$, write $\operatorname{edim}(A)$
+for the least dimension of an evolution algebra containing a copy of $A$.
+Costoya, Fernández Ouaridi and Viruel give $\operatorname{edim}(A)\le n(n+1)/2$ for
+$n=\dim A<\infty$ \cite[Theorem~2.1, pp.~3--4]{cfv} and ask \cite[Question~3.7, p.~7]{cfv}
+\begin{quote}
+``Fixed a field $F$. Is there any $n$-dimensional commutative algebra
+$A$ such that $\operatorname{edim}(A)=\frac{n(n+1)}{2}$?''
+\end{quote}
+Liu \cite[Theorem~1.2 and \S5.2]{liu} answers this for every positive dimension
+and field. For $n=3$, $\operatorname{char} F\ne 2$ and $|F|\ge4$ the answer is no.
+
+We assume bilinearity but neither associativity nor a unit. An evolution algebra
+$E$ has a \emph{natural basis} $e_1,\ldots,e_m$ with $e_ie_j=0$ for $i\ne j$.
+An \emph{evolution envelope} of $A$ is a pair $(E,\Phi)$ with $E$ such an algebra
+and $\Phi:A\to E$ an injective multiplicative linear map whose image contains
+the span $E^2$ of all products \cite[Definition~3.1, p.~5]{cfv}.
+Thus $\Phi(A)$ is an ideal as in \cite[Question~42, p.~26]{survey}.
+The coordinates $\ell_i$ in $\Phi(x)=\sum_i\ell_i(x)e_i$ span the dual $A^*$ by injectivity.
+
+\begin{theorem}\label{thm}
+Let $A$ be a three-dimensional commutative algebra over a field $F$
+with $|F|\ge4$. Extend independent forms $p,q\in A^*$ to a basis with dual
+$b_1,b_2,b_3$ in $A$. Some five-dimensional evolution envelope of $A$ has first
+two coordinates $p,q$ if and only if
+\[
+ b_3^2\ne 0 \quad\text{or}\quad
+ b_1 b_2,\ b_1 b_3,\ b_2 b_3\ \text{are linearly dependent}.
+\]
+If $\operatorname{char}F\ne 2$, every nonzero $p\in A^*$ occurs as the
+first coordinate of a five-dimensional evolution envelope of $A$.
+\end{theorem}
+
+\newpage
+\section{A conic through two prescribed points}
+
+\begin{proof}[Proof of Theorem~\ref{thm}]
+Write $X,Y,Z$ for the functions on $A^*$ given by evaluation at
+$b_1,b_2,b_3$, respectively. Thus $p=(1,0,0)$ and $q=(0,1,0)$.
+On the six-dimensional space $S$ of homogeneous quadratics in $X,Y,Z$,
+let $M:S\to A$ send each monomial to the corresponding product,
+for instance $M(XZ)=b_1b_3$. As in Liu \cite[Lemma~2.1, p.~3]{liu},
+we want $M$ to factor through evaluation at five points spanning $A^*$. In characteristic different from two, this is the injective simultaneous Waring formulation of \cite[Theorem~4.2 and Corollary~4.3, pp.~9--10]{cfv}.
+
+Projecting the ambient product onto $\Phi(A)$ turns any embedding into an
+envelope with the same coordinates \cite[Proposition~3.2, p.~5]{cfv}.
+In an $m$-dimensional envelope with coordinates $\ell_i$ we may write
+$e_i^2=\Phi(v_i)$ with $v_i\in A$. Multiplication and injectivity give
+\begin{equation}\label{prod}
+ xy=\sum_{i=1}^m\ell_i(x)\ell_i(y)v_i\qquad(x,y\in A).
+\end{equation}
+Thus $M(R)=\sum_i R(\ell_i)v_i$ for all $R\in S$. Conversely, given
+this factorization with the $\ell_i$ spanning $A^*$, the coordinate map
+$\Phi:A\to F^m$ is injective. Set $e_i^2=\Phi(v_i)$ and $e_ie_j=0$
+for $i\ne j$ on the standard basis and extend bilinearly.
+Equation~\eqref{prod} follows by testing monomials, so $\Phi$ preserves
+products and $(F^m)^2\subseteq\Phi(A)$.
+
+\paragraph{The obstruction.}
+Five evaluations have a nonzero common kernel in $S$. For the first
+two to be at $p,q$, every member of that kernel must have the form
+\[
+ Q=aXY+bXZ+cYZ+dZ^2.
+\]
+A nonzero multiple of $Z^2$ cannot vanish on a spanning set.
+Thus $M(Q)=0$ must have a solution with $(a,b,c)\ne(0,0,0)$.
+If $b_3^2=0$ this is precisely dependence of the three mixed products.
+If $b_3^2\ne0$, four products in $A$ are dependent and a relation
+cannot involve $b_3^2$ alone. This proves necessity and gives a
+suitable $Q$ under either hypothesis.
+
+\paragraph{Completing the pair.}
+We give an explicit version of the conic argument in
+\cite[Theorem~2.4 and Proposition~3.3, pp.~3--5]{liu}.
+For $B(u,v)=Q(u+v)-Q(u)-Q(v)$, one of $p,q$ has nonzero polar
+$B(u,-)$, since these two polars are $aY+bZ$ and $aX+cZ$.
+Call that point $u$. Choose $g$ with $B(u,g)=1$ and set
+$h=g-Q(g)u$. Then $Q(h)=0$ and $B(u,h)=1$.
+The plane spanned by $u,h$ is nondegenerate for $B$.
+Adjoining a generator of its orthogonal complement gives coordinates
+$U,V,W$ in which $Q=UV-sW^2$ for some $s\in F$.
+
+If $s=0$, take the three coordinate vectors and $(1,0,1),(0,1,1)$
+in these coordinates. The first three evaluations detect the pure squares and the last two then detect $UW$ and $VW$. Only the term in $UV$ can remain. If $s\ne0$, take the first two coordinate vectors and
+$(t,s/t,1)$ for three distinct nonzero $t$. After the first two tests
+a vanishing quadratic has the form $R=\alpha UV+\beta UW+\gamma VW+\delta W^2$. Then
+\[
+ tR(t,s/t,1)=\beta t^2+(\alpha s+\delta)t+\gamma s
+\]
+vanishes at three values, so $\beta=\gamma=0$, $\delta=-\alpha s$ and $R=\alpha Q$. In both cases the common kernel is $FQ$. By rank-nullity the evaluations on
+$Q=0$ span the five-dimensional subspace of $S^*$ annihilating $Q$.
+
+
+The evaluations at $p,q$ are independent by testing $X^2,Y^2$.
+Keep both and extend them to a basis of this subspace using the five
+evaluations just constructed. The resulting points $\ell_1,\ldots,\ell_5$
+span $A^*$, since points in a plane give at most three independent
+quadratic evaluations by restriction to that plane.
+Their evaluation map $T:S\to F^5$ is onto with kernel $FQ\subseteq\ker M$.
+Hence $L(T(R))=M(R)$ defines a linear map $L:F^5\to A$, and
+$v_i=L(e_i)$ gives the required factorization.
+
+\paragraph{One prescribed coordinate.}
+Let $\operatorname{char} F\ne2$ and fix $p\ne0$. This case follows directly from Liu
+\cite[Corollary~4.2, Proposition~3.3 and proof of Theorem~2.4]{liu}.
+The quadrics in $\ker M$ vanishing at $p$ form a space of dimension at least
+$6-3-1=2$. Since only the zero quadric has zero polar form, Liu's corollary
+gives a member with a nonsingular rational zero. By the proposition its zeros
+determine it up to scale. Begin the evaluation basis in Liu's proof with
+the nonzero evaluation at $p$ and apply \cite[Lemma~2.1]{liu}.
+
+Here is a second proof using the pair criterion. If $z\in\ker p$ has $z^2\ne0$,
+take $b_3=z$, complete it to a basis $b_2,b_3$ of $\ker p$ and choose
+$p(b_1)=1$. The second dual form works with $p$. Otherwise
+$2xy=(x+y)^2-x^2-y^2=0$ on $\ker p$, so $b_2b_3=0$ for any such basis.
+\end{proof}
+
+\paragraph{Related results on conics.}
+For odd finite fields, each row of Alnajjarine's table of pencils
+\cite[\S2.10, Table~2.4, p.~34]{al} has positive second or fourth entry,
+giving two distinct rational lines or a nonsingular conic.
+In characteristic different from two, Olberding and Walker
+\cite[Proposition~3.5, p.~359]{ow} obtain a hyperbola for affine pencils
+with independent quadratic parts. Here a mixed term makes one of the
+prescribed points smooth.
+
+\section{Prescribing a basis or an arbitrary pair}
+
+\begin{corollary}\label{triple}
+Let $A$ be a three-dimensional commutative algebra over a field $F$
+with $|F|\ge4$. An ordered basis of $A^*$ occurs as the first three coordinates
+of a five-dimensional evolution envelope of $A$ if and only if the
+mixed products $b_1b_2,b_1b_3,b_2b_3$ of its dual basis are dependent.
+\end{corollary}
+\begin{proof}
+For the fixed-basis formulation see \cite[Definition~3.3 and proof of Theorem~3.5, pp.~5--7]{cfv}.
+Vanishing at $(0,0,1)$ forces $d=0$ in $Q$, giving necessity.
+Conversely a dependence gives such a $Q$ with a nonzero mixed term.
+The three evaluations are independent by testing the three pure squares.
+Extend them to five as in Theorem~\ref{thm}.
+\end{proof}
+
+\begin{corollary}\label{all}
+Let $A$ be a three-dimensional commutative algebra over a field $F$ with
+$|F|\ge4$. Write $zA=\{zx:x\in A\}$ and $A^2=\operatorname{span}_F\{xy:x,y\in A\}$.
+Every independent pair of linear forms on $A$ occurs as
+the first two coordinates of a five-dimensional evolution envelope
+if and only if $A^2\ne A$ or $\dim_F zA\le1$ for every $z\in A$
+with $z^2=0$.
+\end{corollary}
+\begin{proof}
+A pair excluded by Theorem~\ref{thm} gives $A^2=A$ and $z=b_3$
+with $z^2=0$ and $\dim zA=2$. Conversely suppose these conditions hold.
+Multiplication modulo $zA$ induces a nonzero symmetric bilinear map
+$(A/Fz)\times(A/Fz)\to A/zA$, since $A^2=A$. It is nonzero on some pair
+of independent arguments. Indeed, for any basis $x,y$ of $A/Fz$,
+vanishing on $(x,y),(x,x+y),(y,x+y)$ would force all basis products
+to vanish modulo $zA$. Lift a suitable pair to $b_1,b_2$. Then
+$b_1z,b_2z$ span $zA$ and $b_1b_2$ lies outside it, so the first
+two dual coordinates cannot occur together by Theorem~\ref{thm}.
+\end{proof}
+
+\paragraph{When five dimensions do not suffice.}
+A prescribed independent pair or ordered basis failing its test requires six
+dimensions. A smaller envelope would extend to five by adjoining basis vectors
+with zero products. For six, complete the list to a basis of $A^*$ and use
+its members and their pairwise sums \cite[proof of Theorem~2.1, pp.~3--4]{cfv}.
+Their evaluations recover every quadratic coefficient by subtraction
+\cite[(1), p.~2]{liu}, giving \eqref{prod} with six terms.
+
+\newpage
+\section{The cost of fixing a pair}
+Let $\operatorname{char}F\ne2$ and $|F|\ge4$. On a basis $b_1,b_2,b_3$
+set $b_i^2=0$ and $b_ib_j=b_k$ when $i,j,k$ are distinct, extending
+bilinearly. Liu gives this table in characteristic two
+\cite[after Theorem~1.3, p.~2]{liu}. Here the mixed products form a basis and
+$b_3^2=0$, so prescribing the first two dual coordinates requires six
+dimensions by Theorem~\ref{thm} and the preceding argument.
+
+Without prescribed coordinates, four suffice. Take the four points
+$(1,r,t)$ with $r,t\in\{1,-1\}$. They span $A^*$. As in Liu's sign test
+over $\mathbf F_3$ \cite[proof of Lemma~3.5, p.~5]{liu}, the functions
+$1,r,t,rt$ are independent on the sign pairs. Their value vectors are
+orthogonal with squared length $4\ne0$. Thus the quadratic evaluation kernel is spanned by
+$X^2-Y^2$ and $X^2-Z^2$, both killed by $M$. This gives a
+four-dimensional envelope. Three dimensions are impossible, since
+an isomorphism with an evolution algebra would make $A^2=A$ the
+span of three natural basis squares. Those squares would be independent,
+so no nonzero vector could have square zero. Here $b_1^2=0$.
+
+\paragraph{Sharpness of the unrestricted bound.}
+
+Costoya, Fernández Ouaridi and Viruel \cite[Theorem~5.6, p.~14]{cfv}
+prove $\operatorname{edim}(F[t]/(t^n))=2n-1$ for $n\ge1$, $\operatorname{char} F\ne2$
+and $|F|\ge2n-1$. Their lower bound \cite[Proposition~5.5, p.~14]{cfv}
+uses Alder and Strassen \cite{as}.
+
+\begin{corollary}\label{sharp}
+Over a field $F$ of characteristic different from two with $|F|\ge4$,
+the largest minimal evolution dimension among three-dimensional
+commutative $F$-algebras is five. For $A=F[t]/(t^3)$ the minimum
+is five even with any two independent linear forms on $A$ prescribed
+as the first two coordinates.
+\end{corollary}
+\begin{proof}
+The unrestricted maximum follows from Liu \cite[Theorem~1.2 and \S5.2]{liu}
+and Costoya, Fernández Ouaridi and Viruel \cite[Theorem~5.6]{cfv},
+since $|F|\ge5$ here. Theorem~\ref{thm} also gives the upper bound.
+In $A=F[t]/(t^3)$, comparing constant and quadratic terms gives
+$z^2=0\Rightarrow z\in Ft^2$. Then $zA\subseteq Ft^2$, so Corollary~\ref{all}
+allows every independent pair.
+
+For a direct lower bound, choose a basis of $A^*$ among the coordinates of
+any embedding into an $m$-dimensional evolution algebra. Some dual basis
+vector $u\in A$ has nonzero constant term and hence is a unit. Two coordinates
+vanish on $u$, so the image of $uA=A$ lies in the span of at most $m-2$
+natural basis squares. Thus $m-2\ge3$.
+\end{proof}
+
+\paragraph{Formal scope.}
+The Lean declaration \href{https://github.com/the-omega-institute/trureturing/blob/eeeb577f770162693b1489ba6ece24ba4cf221fc/D5/S3/QuadraticForms/EvolutionAlgebras/TernaryOddFieldEnvelope.lean}{\texttt{five\_dimensional\_envelope}}
+proves the unrestricted upper bound of Corollary~\ref{sharp},
+including injectivity and containment of all ambient products.
+The prescribed coordinates, the example and the lower bound have
+written proofs above.
+
+\begin{thebibliography}{9}
+\small\setlength{\itemsep}{2pt}
+\bibitem{as} A.~Alder and V.~Strassen,
+\emph{On the algorithmic complexity of associative algebras},
+Theoretical Computer Science \textbf{15} (1981), 201--211.
+\href{https://doi.org/10.1016/0304-3975(81)90070-0}{doi:10.1016/0304-3975(81)90070-0}.
+\bibitem{al} N.~Alnajjarine,
+\href{https://research.sabanciuniv.edu/id/eprint/47426/}{\emph{Orbits of tensors over finite fields}},
+PhD thesis, Sabanc{\i} University (2022).
+\bibitem{cfv} C.~Costoya, A.~Fernández Ouaridi and A.~Viruel,
+\emph{Commutative algebras are ideals of evolution algebras},
+\href{https://arxiv.org/pdf/2609.32784v1}{arXiv:2609.32784v1} (2026).
+\bibitem{survey} I.~Kaygorodov, C.~Martín González and A.~Viruel,
+\emph{Evolution algebras: a survey of results and a list of open problems},
+\href{https://arxiv.org/pdf/2610.22248v1}{arXiv:2610.22248v1} (2026).
+\bibitem{liu} D.~Z. Liu,
+\emph{COMMUTATIVE ALGEBRAS OF MAXIMAL EVOLUTION DIMENSION},
+Zenodo, 24 October 2026.
+\href{https://doi.org/10.5281/zenodo.23608107}{doi:10.5281/zenodo.23608107}.
+\bibitem{ow} B.~Olberding and E.~A. Walker,
+\emph{Bisector fields and pencils of conics},
+Aequationes Mathematicae \textbf{99} (2025), 351--376.
+\href{https://doi.org/10.1007/s00010-024-01033-9}{doi:10.1007/s00010-024-01033-9}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang. Licensed under CC BY 4.0.
+\end{document}

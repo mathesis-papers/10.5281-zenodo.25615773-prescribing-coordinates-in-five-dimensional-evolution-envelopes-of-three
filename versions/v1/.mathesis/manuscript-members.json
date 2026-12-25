@@ -1,0 +1,21 @@
+{
+  "archive_bytes": 6623,
+  "archive_sha256": "c3b6ae2ba4a6a2873b5b7a596d6ea5ec6a7ed0adf40503bd5f3fd7f1dc855628",
+  "format": "zip",
+  "gap": null,
+  "members": {
+    "versions/v1/manuscript/README.txt": {
+      "archive_path": "README.txt",
+      "bytes": 238,
+      "sha256": "c0e373c63479929c2a4ca9600fef2996721d80185a531464673ed917cb9ba249"
+    },
+    "versions/v1/manuscript/note.tex": {
+      "archive_path": "note.tex",
+      "bytes": 15625,
+      "sha256": "973506dd0e99aacdd8f11e72b2e2855aa8670dbb68397eef8d484cadde5b583a"
+    }
+  },
+  "schema": "mathesis.manuscript-members.v1",
+  "state": "available",
+  "version": 1
+}

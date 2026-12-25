@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 76569,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "fba7b325b9914835149f5d78344bc3e61c07dcca87f56a54e75a073fd24aedd0",
+      "sha256": "fba7b325b9914835149f5d78344bc3e61c07dcca87f56a54e75a073fd24aedd0"
+    },
+    "source": {
+      "bytes": 6623,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "c3b6ae2ba4a6a2873b5b7a596d6ea5ec6a7ed0adf40503bd5f3fd7f1dc855628",
+      "sha256": "c3b6ae2ba4a6a2873b5b7a596d6ea5ec6a7ed0adf40503bd5f3fd7f1dc855628"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refine Liu’s negative answer (Theorem 1.2, 24 October 2026) to Question 3.7 of Costoya, Fernández Ouaridi and Viruel (arXiv:2609.32784v1, §3, p. 7) for three-dimensional commutative algebras over fields of characteristic different from two with at least four elements. Liu’s argument already allows any nonzero linear functional as the first coordinate of a five-dimensional evolution envelope. Over any field with at least four elements, we give a four-product criterion for prescribing two independent linear functionals as the first two coordinates. The proof extends two evaluations on a conic to a basis of five evaluations.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "eeeb577f770162693b1489ba6ece24ba4cf221fc",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/eeeb577f770162693b1489ba6ece24ba4cf221fc/D5/S3/QuadraticForms/EvolutionAlgebras/TernaryOddFieldEnvelope.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 76569,
+      "sha256": "fba7b325b9914835149f5d78344bc3e61c07dcca87f56a54e75a073fd24aedd0",
+      "url": "/api/v1/collected-papers/costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-24T22:51:27.653561901Z",
+    "record": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field",
+    "repository_name": "10.5281-zenodo.25615773-prescribing-coordinates-in-five-dimensional-evolution-envelopes-of-three",
+    "source": {
+      "bytes": 6623,
+      "sha256": "c3b6ae2ba4a6a2873b5b7a596d6ea5ec6a7ed0adf40503bd5f3fd7f1dc855628",
+      "url": "/api/v1/collected-papers/costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field/files/source?version=1"
+    },
+    "title": "Prescribing coordinates in five-dimensional evolution envelopes of three-dimensional commutative algebras — A refinement of Liu’s answer to the evolution dimension question of Costoya, Fernández Ouaridi and Viruel",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-24T22:51:27.653561901Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "costoya-fernandez-ouaridi-viruel-2026-ternary-envelope-odd-field"
+  }
+}
